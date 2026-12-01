@@ -7,15 +7,15 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
 
 🎯 Business Objectives
 
-Analyze team performance, wins, losses, and win percentages.
+- Analyze team performance, wins, losses, and win percentages.
 
-Compare batting-first and chasing strategies.
+- Compare batting-first and chasing strategies.
 
-Examine the relationship between first-innings scores and defending success.
+- Examine the relationship between first-innings scores and defending success.
 
-Analyze bowling performance and leading wicket-takers.
+- Analyze bowling performance and leading wicket-takers.
 
-Identify frequently used venues and explore venue-level chasing trends.
+- Identify frequently used venues and explore venue-level chasing trends.
 
 🛠️ Tools & Technologies
 
