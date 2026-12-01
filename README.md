@@ -6,7 +6,7 @@ An end-to-end cricket data analytics project exploring Indian Premier League (IP
 This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL data through an interactive three-page dashboard.
 
 🎯 **Business Objectives**
-
+--
   - Analyze team performance, wins, losses, and win percentages.
 
   - Compare batting-first and chasing strategies.
@@ -18,7 +18,7 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
   - Identify frequently used venues and explore venue-level chasing trends.
 
 🛠️ **Tools & Technologies**
-
+--
   - Python — Data cleaning and exploration
 
   - SQL / MySQL — Data querying and analysis
@@ -28,7 +28,7 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
   - Excel / CSV — Data storage and intermediate data handling
 
 📂 **Dataset**
-
+--
   - **Deliveries:** 295,732 records
 
   - **Matches:** 1,243 matches
@@ -38,7 +38,7 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
 The dataset was cleaned and processed before being used for analysis.
 
 📊 **Dashboard Pages**
-
+--
 1. **Overall Tournament Performance**
 
     - Team wins and losses
@@ -72,7 +72,7 @@ The dataset was cleaned and processed before being used for analysis.
     - Venue chase success vs match volume
 
 🔍 **Key Insights**
-
+--
   - Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
 
   - Teams chasing accounted for 672 wins, compared with 561 wins while batting first, in the strategy win-distribution analysis.
@@ -95,7 +95,7 @@ The dataset was cleaned and processed before being used for analysis.
 <!-- Add dashboard screenshots here -->
 
 💡 **Skills Demonstrated**
-
+--
   - Data cleaning and validation
 
   - Exploratory Data Analysis (EDA)
