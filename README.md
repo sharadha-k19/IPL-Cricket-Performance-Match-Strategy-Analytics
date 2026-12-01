@@ -1,11 +1,11 @@
 # IPL-Cricket-Performance-Match-Strategy-Analytics
-📌 Project Overview
+📌 **Project Overview**
 
 An end-to-end cricket data analytics project exploring Indian Premier League (IPL) match data to uncover insights into team performance, batting strategies, bowling performance, and venue trends.
 
 This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL data through an interactive three-page dashboard.
 
-🎯 Business Objectives
+🎯 **Business Objectives**
 
 - Analyze team performance, wins, losses, and win percentages.
 
@@ -17,7 +17,7 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
 
 - Identify frequently used venues and explore venue-level chasing trends.
 
-🛠️ Tools & Technologies
+🛠️ **Tools & Technologies**
 
 - Python — Data cleaning and exploration
 
@@ -27,19 +27,19 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
 
 - Excel / CSV — Data storage and intermediate data handling
 
-📂 Dataset
+📂 **Dataset**
 
-- Deliveries: 295,732 records
+- **Deliveries:** 295,732 records
 
-- Matches: 1,243 matches
+- **Matches:** 1,243 matches
 
 - **Teams Analyzed:** 15 IPL teams
 
 The dataset was cleaned and processed before being used for analysis.
 
-📊 Dashboard Pages
+📊 **Dashboard Pages**
 
-1. Overall Tournament Performance
+1. **Overall Tournament Performance**
 
   - Team wins and losses
 
@@ -49,7 +49,7 @@ The dataset was cleaned and processed before being used for analysis.
 
   - Overall team performance comparisons
 
-2. Batting & Match Strategy
+2. **Batting & Match Strategy**
 
   - Batting-first vs chasing performance
 
@@ -59,7 +59,7 @@ The dataset was cleaned and processed before being used for analysis.
 
   - Strategy-related analysis
 
-3. Bowling & Venue Analysis
+3. **Bowling & Venue Analysis**
 
   - Leading IPL wicket-takers
 
@@ -71,7 +71,7 @@ The dataset was cleaned and processed before being used for analysis.
 
   - Venue chase success vs match volume
 
-🔍 Key Insights
+🔍 **Key Insights**
 
   - Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
 
@@ -94,7 +94,7 @@ The dataset was cleaned and processed before being used for analysis.
 
 <!-- Add dashboard screenshots here -->
 
-💡 Skills Demonstrated
+💡 **Skills Demonstrated**
 
   - Data cleaning and validation
 
@@ -110,11 +110,11 @@ The dataset was cleaned and processed before being used for analysis.
 
   - Analytical storytelling
 
-🚀 Project Outcome
+🚀 **Project Outcome**
 
 Developed an interactive Power BI dashboard that transforms IPL match and delivery data into insights on team performance, match strategies, bowling statistics, and venue trends.
 
-👩‍💻 Author
+👩‍💻 **Author**
 
 Sharadha Kattalingannagari
 
