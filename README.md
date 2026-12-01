@@ -73,15 +73,15 @@ The dataset was cleaned and processed before being used for analysis.
 
 🔍 **Key Insights**
 
-    - Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
+  - Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
 
-    - Teams chasing accounted for 672 wins, compared with 561 wins while batting first, in the strategy win-distribution analysis.
+  - Teams chasing accounted for 672 wins, compared with 561 wins while batting first, in the strategy win-distribution analysis.
 
-    - Defending success increased across higher first-innings score ranges in the analyzed data.
+  - Defending success increased across higher first-innings score ranges in the analyzed data.
 
-    - Yuzvendra Chahal ranked among the leading wicket-takers, with 233 wickets in the analyzed dataset.
+  - Yuzvendra Chahal ranked among the leading wicket-takers, with 233 wickets in the analyzed dataset.
 
-    - The venue analysis explored the relationship between venue match volume and chasing success.
+  - The venue analysis explored the relationship between venue match volume and chasing success.
 
 📈 Dashboard Preview
 <img width="1161" height="655" alt="Screenshot 2026-12-01 at 3 19 58 PM" src="https://github.com/user-attachments/assets/40c321fd-e613-461f-80a4-307dc3d1b425" />
@@ -96,19 +96,19 @@ The dataset was cleaned and processed before being used for analysis.
 
 💡 **Skills Demonstrated**
 
-    - Data cleaning and validation
+  - Data cleaning and validation
 
-    - Exploratory Data Analysis (EDA)
+  - Exploratory Data Analysis (EDA)
 
-    - SQL querying and aggregation
+  - SQL querying and aggregation
 
-    - KPI analysis
+  - KPI analysis
 
-    - Data visualization
+  - Data visualization
 
-    - Dashboard design
+  - Dashboard design
 
-    - Analytical storytelling
+  - Analytical storytelling
 
 🚀 **Project Outcome**
 
