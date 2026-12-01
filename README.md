@@ -33,7 +33,7 @@ This project uses Python, SQL, and Power BI to clean, analyze, and visualize IPL
 
 - Matches: 1,243 matches
 
-- Teams: 19 batting teams represented in the cleaned dataset
+- **Teams Analyzed:** 15 IPL teams
 
 The dataset was cleaned and processed before being used for analysis.
 
@@ -41,47 +41,47 @@ The dataset was cleaned and processed before being used for analysis.
 
 1. Overall Tournament Performance
 
-- Team wins and losses
+  - Team wins and losses
 
-- Team win percentages
+  - Team win percentages
 
-- Matches played by teams
+  - Matches played by teams
 
-- Overall team performance comparisons
+  - Overall team performance comparisons
 
 2. Batting & Match Strategy
 
-- Batting-first vs chasing performance
+  - Batting-first vs chasing performance
 
-- Chase success across target ranges
+  - Chase success across target ranges
 
-- First-innings score and defending success
+  - First-innings score and defending success
 
-- Strategy-related analysis
+  - Strategy-related analysis
 
 3. Bowling & Venue Analysis
 
-- Leading IPL wicket-takers
+  - Leading IPL wicket-takers
 
-- Bowling average comparisons
+  - Bowling average comparisons
 
-- Bowling economy performance
+  - Bowling economy performance
 
-- Most frequently used IPL venues
+  - Most frequently used IPL venues
 
-- Venue chase success vs match volume
+  - Venue chase success vs match volume
 
 🔍 Key Insights
 
-- Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
+  - Gujarat Titans recorded a 61.04% win rate in the analyzed team performance results.
 
-- Teams chasing accounted for 672 wins, compared with 561 wins while batting first, in the strategy win-distribution analysis.
+  - Teams chasing accounted for 672 wins, compared with 561 wins while batting first, in the strategy win-distribution analysis.
 
-- Defending success increased across higher first-innings score ranges in the analyzed data.
+  - Defending success increased across higher first-innings score ranges in the analyzed data.
 
-- Yuzvendra Chahal ranked among the leading wicket-takers, with 233 wickets in the analyzed dataset.
+  - Yuzvendra Chahal ranked among the leading wicket-takers, with 233 wickets in the analyzed dataset.
 
-- The venue analysis explored the relationship between venue match volume and chasing success.
+  - The venue analysis explored the relationship between venue match volume and chasing success.
 
 📈 Dashboard Preview
 <img width="1161" height="655" alt="Screenshot 2026-12-01 at 3 19 58 PM" src="https://github.com/user-attachments/assets/40c321fd-e613-461f-80a4-307dc3d1b425" />
@@ -96,19 +96,19 @@ The dataset was cleaned and processed before being used for analysis.
 
 💡 Skills Demonstrated
 
-- Data cleaning and validation
+  - Data cleaning and validation
 
-- Exploratory Data Analysis (EDA)
+  - Exploratory Data Analysis (EDA)
 
-- SQL querying and aggregation
+  - SQL querying and aggregation
 
-- KPI analysis
+  - KPI analysis
 
-- Data visualization
+  - Data visualization
 
-- Dashboard design
+  - Dashboard design
 
-- Analytical storytelling
+  - Analytical storytelling
 
 🚀 Project Outcome
 
