@@ -115,7 +115,6 @@ The dataset was cleaned and processed before being used for analysis.
 Developed an interactive Power BI dashboard that transforms IPL match and delivery data into insights on team performance, match strategies, bowling statistics, and venue trends.
 
 ## 📂 Project Structure
-
 - **`notebook/`** – Python analysis files
 - **`scripts/`** – Python scripts for data exploration and toss data extraction
 - **`sql/`** – SQL queries used for analysis
