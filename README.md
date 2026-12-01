@@ -111,7 +111,7 @@ The dataset was cleaned and processed before being used for analysis.
   - Analytical storytelling
 
 🚀 **Project Outcome**
-
+--
 Developed an interactive Power BI dashboard that transforms IPL match and delivery data into insights on team performance, match strategies, bowling statistics, and venue trends.
 
 ## 📂 Project Structure
